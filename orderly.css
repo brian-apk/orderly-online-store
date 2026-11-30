@@ -1,0 +1,83 @@
+ol {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: black;
+}
+
+ol li {
+    float: left;
+}
+
+ol li a{
+display: block;
+color: rgb(251, 248, 248);
+text-align: center;
+padding: 14px 16px;
+text-decoration: none;
+}
+
+ol li a:hover {
+    background-color: red;
+}
+
+h1{
+    text-align: center;
+    font-style:italic;
+    font-family: tahoma, sans-serif;
+}
+
+#logo{
+    background-color: rgb(45, 45, 244);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+   
+}
+
+.card {
+  border: 1px solid red;
+  padding: 16px;
+  width: 200px;
+  text-align: center;
+  border-radius: 20px;
+  cursor: pointer;
+  display: inline-block;
+  margin: 20px;
+}
+
+.card:hover {
+  background-color: blue;
+  color: white;
+}
+
+body {
+  background-color: rgb(45, 45, 244);
+  color: whitesmoke;
+  font-family: tahoma, sans-serif;
+  text-align: center;
+}
+
+button {
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px;
+    cursor: pointer;
+}
+
+.frm {
+    padding: 16px;
+    width: 200px;
+    text-align: center;
+    display: block;
+    margin: 20px;
+
+}
